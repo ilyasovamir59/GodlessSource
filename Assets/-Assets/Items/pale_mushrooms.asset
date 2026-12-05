@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d8c603f767d3f54692f671cabde9ed1, type: 3}
+  m_Name: pale_mushrooms
+  m_EditorClassIdentifier: 
+  id: pale_mushrooms
+  displayName: Pale Mushrooms
+  description: They grow where the dead lie shallow. Do not eat them. Healers pay
+    well.
+  category: 1
+  icon: {fileID: 2800000, guid: a93a28489fdb92348bb24673cd9e3d2d, type: 3}
+  color: {r: 0.86, g: 0.83, b: 0.72, a: 1}
+  sellPrice: 5
+  maxStack: 20
+  healAmount: 0
+  staminaAmount: 0
+  weaponPrefab: {fileID: 0}
+  heldPrefab: {fileID: 0}

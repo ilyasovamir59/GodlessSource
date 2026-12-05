@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2ea6c5cb67fec843a134753f0a8f611, type: 3}
+  m_Name: VoiceLibrary
+  m_EditorClassIdentifier: 
+  manGreet:
+  - {fileID: 8300000, guid: 4d097c19cc4319048b3d42454e450a74, type: 3}
+  - {fileID: 8300000, guid: cc4a9a7da1c86dd46b8cc2281d2d3a61, type: 3}
+  - {fileID: 8300000, guid: f925389d3f2c80c4f838fe683838c534, type: 3}
+  - {fileID: 8300000, guid: 460a2614f0cccd84d81928213b2861c5, type: 3}
+  - {fileID: 8300000, guid: 2806da05591794c4a9485bc04964033c, type: 3}
+  - {fileID: 8300000, guid: 599b53530373c4946b32c2224e16b7d1, type: 3}
+  - {fileID: 8300000, guid: 320fe772f435d0b41b84d582f20384d0, type: 3}
+  - {fileID: 8300000, guid: 8ccce42097d397c4f960c39ff965fdbe, type: 3}
+  - {fileID: 8300000, guid: 49dcb676cf830db428691e317089c916, type: 3}
+  manAnnoyed:
+  - {fileID: 8300000, guid: 7c91f8efc4956c542a70bd634fa10255, type: 3}
+  - {fileID: 8300000, guid: b23f786f55e75d949b6703041d3c092b, type: 3}
+  womanGreet:
+  - {fileID: 8300000, guid: 16a8c97a0b4bcf84bb02e4c0728d1254, type: 3}
+  - {fileID: 8300000, guid: a520e66588429364c84c341dc2c4a572, type: 3}
+  - {fileID: 8300000, guid: 27df04832f95e6a4bbaa7347a784dc39, type: 3}
+  - {fileID: 8300000, guid: ba491e82f1842454b9095520087156ad, type: 3}
+  - {fileID: 8300000, guid: a3dddcc9386a6e8428af600855986049, type: 3}
+  - {fileID: 8300000, guid: f8d9d94799fdb1d47afd5fca91b0f412, type: 3}
+  - {fileID: 8300000, guid: 22a2cfdb58406e746a62f40cac7f7201, type: 3}
+  womanAnnoyed:
+  - {fileID: 8300000, guid: d46708d847ee8b14794d4c4e61cb70c2, type: 3}
+  merchantCall:
+  - {fileID: 8300000, guid: 8ccce42097d397c4f960c39ff965fdbe, type: 3}
+  - {fileID: 8300000, guid: 5151d008a442e5a4ea06955faa25c79a, type: 3}
+  - {fileID: 8300000, guid: 3ab75dda2811f034fa5fa3f90f36dedb, type: 3}
+  - {fileID: 8300000, guid: 49dcb676cf830db428691e317089c916, type: 3}
+  knightCalm:
+  - {fileID: 8300000, guid: 2122bfe11fc69c54da3176b1bf2963e0, type: 3}
+  - {fileID: 8300000, guid: 0207b7e3934da8d4084e2d769a7d816a, type: 3}
+  - {fileID: 8300000, guid: 8808e9ea238e55d4da07fcadfcca131f, type: 3}
+  - {fileID: 8300000, guid: 82ec30708e3e14843a3bcfb6f0c6e31d, type: 3}
+  - {fileID: 8300000, guid: 717ada6c78abb7244a8e75479f844016, type: 3}
+  knightAnnoyed:
+  - {fileID: 8300000, guid: 4247c9dd0a1178243812fb83082b1658, type: 3}
+  - {fileID: 8300000, guid: 130a4ac2639dea1419dabccf47c4f54b, type: 3}
+  - {fileID: 8300000, guid: fc11c986ad0a41746811302091f4cddf, type: 3}
+  knightHostile:
+  - {fileID: 8300000, guid: 7a46d484bb98cf54484c57feb1d84b90, type: 3}
+  - {fileID: 8300000, guid: 45da70fb4ab131147acc943f1bc2920d, type: 3}
+  volume: 1

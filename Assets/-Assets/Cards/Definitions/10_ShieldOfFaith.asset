@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13df1d03a280387498d4c106524edf2b, type: 3}
+  m_Name: 10_ShieldOfFaith
+  m_EditorClassIdentifier: 
+  id: ShieldOfFaith
+  displayName: Aegis of Faith
+  type: 1
+  keywords: 0
+  art: {fileID: 2800000, guid: 3773972969efef64a913abc6e2681091, type: 3}
+  titledArt: 1
+  crossMark: {fileID: 2800000, guid: ca366d1e2805f7d47aed92f814903a73, type: 3}
+  cost: 1
+  upgradedCost: -1
+  description: Gain {block} block for {duration}.
+  upgradedDescription: 
+  values:
+  - key: block
+    kind: 2
+    baseValue: 10
+    upgradedValue: 15
+  - key: duration
+    kind: 4
+    baseValue: 6
+    upgradedValue: 6
+  effects:
+  - rid: 4010089419234607338
+  canUpgrade: 1
+  castStyle: 0
+  releaseDelay: 0.28
+  references:
+    version: 2
+    RefIds:
+    - rid: 4010089419234607338
+      type: {class: BlockEffect, ns: , asm: Assembly-CSharp}
+      data:
+        condition: 0
+        blockKey: block
+        durationKey: duration
+        duration: 6

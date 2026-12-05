@@ -1,0 +1,113 @@
+# SketchUp materials
+newmtl Aluminum
+Ka 1 1 1
+Kd 1.0000 1.0000 1.0000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+map_Kd textures/Aluminum.jpg
+
+newmtl Wood_Floor_Dark
+Ka 1 1 1
+Kd 1.0000 1.0000 1.0000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+map_Kd textures/Wood_Floor_Dark.jpg
+
+newmtl mat_3
+Ka 1 1 1
+Kd 1.0000 1.0000 1.0000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+map_Kd textures/31_plywood_texture-seamless.jpg
+
+newmtl mat_4
+Ka 1 1 1
+Kd 1.0000 1.0000 1.0000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+map_Kd textures/107_cherry_wood_medium_color_texture.jpg
+
+newmtl mat_8
+Ka 1 1 1
+Kd 1.0000 1.0000 1.0000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+map_Kd textures/6_Tuscan_oak_light_wood_fine_texture-seamless.jpg
+
+newmtl mat_9
+Ka 1 1 1
+Kd 1.0000 1.0000 1.0000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+map_Kd textures/89_pine_light_wood_fine_texture-seamless.jpg
+
+newmtl mat_10
+Ka 1 1 1
+Kd 1.0000 1.0000 1.0000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+map_Kd textures/89_pine_light_wood_fine_texture-seamless.jpg
+
+newmtl mat_11
+Ka 1 1 1
+Kd 1.0000 1.0000 1.0000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+map_Kd textures/31_plywood_texture-seamless.jpg
+
+newmtl mat_12
+Ka 1 1 1
+Kd 1.0000 1.0000 1.0000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+map_Kd textures/6_Tuscan_oak_light_wood_fine_texture-seamless.jpg
+
+newmtl Color_M08
+Ka 1 1 1
+Kd 0.1176 0.1176 0.1176
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl Color_M05
+Ka 1 1 1
+Kd 0.4471 0.4471 0.4471
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl mat_13
+Ka 1 1 1
+Kd 1.0000 1.0000 1.0000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+map_Kd textures/6_Tuscan_oak_light_wood_fine_texture-seamless.jpg
+
+newmtl SU_Default
+Ka 1 1 1
+Kd 0.92 0.92 0.92
+Ks 0 0 0
+d 1
+illum 1

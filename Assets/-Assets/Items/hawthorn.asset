@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d8c603f767d3f54692f671cabde9ed1, type: 3}
+  m_Name: hawthorn
+  m_EditorClassIdentifier: 
+  id: hawthorn
+  displayName: Hawthorn Berries
+  description: Dark red berries. Old women say they keep the heart beating in hard
+    times.
+  category: 0
+  icon: {fileID: 2800000, guid: 6ad69f3d1294519428d401db0fc7e491, type: 3}
+  color: {r: 0.55, g: 0.06, b: 0.08, a: 1}
+  sellPrice: 3
+  maxStack: 20
+  healAmount: 6
+  staminaAmount: 5
+  weaponPrefab: {fileID: 0}
+  heldPrefab: {fileID: 0}

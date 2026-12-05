@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13df1d03a280387498d4c106524edf2b, type: 3}
+  m_Name: 09_SacrificialAsh
+  m_EditorClassIdentifier: 
+  id: SacrificialAsh
+  displayName: Sacrificial Ash
+  type: 0
+  keywords: 1
+  art: {fileID: 2800000, guid: 3b5dc5ae7e7e3c74883d20a332e8b229, type: 3}
+  titledArt: 1
+  crossMark: {fileID: 2800000, guid: ca366d1e2805f7d47aed92f814903a73, type: 3}
+  cost: 0
+  upgradedCost: -1
+  description: Lose {hpCost} health. Gain {ember} Ember.
+  upgradedDescription: 
+  values:
+  - key: hpCost
+    kind: 0
+    baseValue: 5
+    upgradedValue: 3
+  - key: ember
+    kind: 0
+    baseValue: 2
+    upgradedValue: 2
+  effects:
+  - rid: 4010089419234607325
+  - rid: 4010089419234607326
+  canUpgrade: 1
+  castStyle: 0
+  releaseDelay: 0.28
+  references:
+    version: 2
+    RefIds:
+    - rid: 4010089419234607325
+      type: {class: LoseHealthEffect, ns: , asm: Assembly-CSharp}
+      data:
+        condition: 0
+        amountKey: hpCost
+    - rid: 4010089419234607326
+      type: {class: GainEmberEffect, ns: , asm: Assembly-CSharp}
+      data:
+        condition: 0
+        amountKey: ember
+        amount: 1

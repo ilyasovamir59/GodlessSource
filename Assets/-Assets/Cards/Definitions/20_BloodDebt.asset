@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13df1d03a280387498d4c106524edf2b, type: 3}
+  m_Name: 20_BloodDebt
+  m_EditorClassIdentifier: 
+  id: BloodDebt
+  displayName: Blood Debt
+  type: 3
+  keywords: 1
+  art: {fileID: 2800000, guid: 1a66e04658cda084494b6c6b5d5cceb8, type: 3}
+  titledArt: 1
+  crossMark: {fileID: 2800000, guid: ca366d1e2805f7d47aed92f814903a73, type: 3}
+  cost: 0
+  upgradedCost: -1
+  description: When you draw this card, lose {hpCost} health.
+  upgradedDescription: 
+  values:
+  - key: hpCost
+    kind: 0
+    baseValue: 3
+    upgradedValue: 3
+  effects:
+  - rid: 4010089419234607327
+  canUpgrade: 0
+  castStyle: 1
+  releaseDelay: 0.15
+  references:
+    version: 2
+    RefIds:
+    - rid: 4010089419234607327
+      type: {class: OnDrawLoseHealthEffect, ns: , asm: Assembly-CSharp}
+      data:
+        condition: 0
+        amountKey: hpCost

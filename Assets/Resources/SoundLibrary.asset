@@ -1,0 +1,670 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba3644450b583604f8c47c5c849c7496, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: 
+  sfxVolume: 1
+  ambienceVolume: 1
+  groups:
+  - key: amb.forest
+    clips:
+    - {fileID: 8300000, guid: 593377ab4c20f1046bb591b4f0281fc0, type: 3}
+    volume: 0.6
+    pitch: {x: 1, y: 1}
+  - key: amb.forest.rain
+    clips:
+    - {fileID: 8300000, guid: 87452dbfdeeaac141b6f7d54556d1507, type: 3}
+    volume: 0.6
+    pitch: {x: 1, y: 1}
+  - key: amb.forest.storm
+    clips:
+    - {fileID: 8300000, guid: 571663fab31ae6a4eb30db01e3a10999, type: 3}
+    volume: 0.65
+    pitch: {x: 1, y: 1}
+  - key: amb.interior
+    clips:
+    - {fileID: 8300000, guid: 05e43ed5564da5d408b004075e7d7e2c, type: 3}
+    volume: 0.55
+    pitch: {x: 1, y: 1}
+  - key: amb.interior.rain
+    clips:
+    - {fileID: 8300000, guid: 08c1d505282bb664483780033b3db6fe, type: 3}
+    volume: 0.55
+    pitch: {x: 1, y: 1}
+  - key: amb.interior.storm
+    clips:
+    - {fileID: 8300000, guid: 8846a079d3a4b66418b2ce1be35964e9, type: 3}
+    volume: 0.6
+    pitch: {x: 1, y: 1}
+  - key: amb.crows
+    clips:
+    - {fileID: 8300000, guid: 23f39174131df9f498a6f12f0eca1dd3, type: 3}
+    volume: 0.5
+    pitch: {x: 0.88, y: 1.02}
+  - key: amb.branch
+    clips:
+    - {fileID: 8300000, guid: 10021a974973aa545adb5f20523e278d, type: 3}
+    volume: 0.75
+    pitch: {x: 0.85, y: 1.05}
+  - key: amb.thunder
+    clips:
+    - {fileID: 8300000, guid: c2f1252ee01e3354ab64b42822c09f2a, type: 3}
+    volume: 0.55
+    pitch: {x: 0.8, y: 1}
+  - key: amb.frogs
+    clips:
+    - {fileID: 8300000, guid: f287c99f35472064aae89e30302766c0, type: 3}
+    volume: 0.4
+    pitch: {x: 0.95, y: 1.05}
+  - key: amb.drip
+    clips:
+    - {fileID: 8300000, guid: 8b4200a766ef5e74e90bd19152cd6f50, type: 3}
+    volume: 0.35
+    pitch: {x: 0.9, y: 1.1}
+  - key: step.dirt.walk
+    clips:
+    - {fileID: 8300000, guid: 332fc19486db4c0428554d72d11394b0, type: 3}
+    - {fileID: 8300000, guid: dd82ab5cb424890418f50d29f6cc8ef3, type: 3}
+    - {fileID: 8300000, guid: 7fdf5d8207726c64297651e9993c55fb, type: 3}
+    - {fileID: 8300000, guid: 637f6009b3a60ad49b3cb10bd63513aa, type: 3}
+    - {fileID: 8300000, guid: 51972f070a48c714a91a38d389468fec, type: 3}
+    volume: 0.7
+    pitch: {x: 0.92, y: 1.08}
+  - key: step.dirt.run
+    clips:
+    - {fileID: 8300000, guid: 540937202abb130409355f9198f8eed0, type: 3}
+    - {fileID: 8300000, guid: b77a54eac4186b34996cbac2d6a521c1, type: 3}
+    - {fileID: 8300000, guid: e8205fb12b64c904ea9ec21e808525a3, type: 3}
+    - {fileID: 8300000, guid: 3dc8a1548c7e9d842afdf8101278cc0b, type: 3}
+    - {fileID: 8300000, guid: d92f11de61e612b40aee06b4241129b0, type: 3}
+    volume: 0.75
+    pitch: {x: 0.95, y: 1.08}
+  - key: step.dirt.jump
+    clips:
+    - {fileID: 8300000, guid: 413b359136615f54296e1f33c0dfa619, type: 3}
+    volume: 0.6
+    pitch: {x: 0.95, y: 1.05}
+  - key: step.dirt.land
+    clips:
+    - {fileID: 8300000, guid: 65ad654d374480c448b4a2b930d3d276, type: 3}
+    volume: 0.8
+    pitch: {x: 0.92, y: 1.05}
+  - key: step.dirt.walk.chain
+    clips:
+    - {fileID: 8300000, guid: d3b8d3528f6c16748a924feed1126f5f, type: 3}
+    - {fileID: 8300000, guid: 97d35b64317e9e340a53bd683a2cba0f, type: 3}
+    - {fileID: 8300000, guid: 28a1b4fbe5e16fc49a5481ceb4ac174c, type: 3}
+    - {fileID: 8300000, guid: 8f3f2b0e9aa66d7469a4109cdfb43c9a, type: 3}
+    - {fileID: 8300000, guid: ab12aa09d1169844f8621f8794ee136c, type: 3}
+    volume: 0.7
+    pitch: {x: 0.92, y: 1.08}
+  - key: step.dirt.run.chain
+    clips:
+    - {fileID: 8300000, guid: 31021f27cfb7046469b4f757ea2b5607, type: 3}
+    - {fileID: 8300000, guid: 2526ed661e53b5c4a8299192f93863a1, type: 3}
+    - {fileID: 8300000, guid: 6a938f89a7645594fb11e7f555e59322, type: 3}
+    - {fileID: 8300000, guid: 2e8b440562bcfba4eaff8f9c6960cabf, type: 3}
+    - {fileID: 8300000, guid: 1be5cd1d2b95f96438cfd2867ab1cb02, type: 3}
+    volume: 0.75
+    pitch: {x: 0.95, y: 1.08}
+  - key: step.dirt.land.chain
+    clips:
+    - {fileID: 8300000, guid: d0eb0d4d063db844d857fc3e25493fb4, type: 3}
+    volume: 0.85
+    pitch: {x: 0.92, y: 1.05}
+  - key: step.stone.walk
+    clips:
+    - {fileID: 8300000, guid: 47d2a3f42c7585e498b92127f388f647, type: 3}
+    - {fileID: 8300000, guid: 7872726e0c8ec884aa4663df084e0ab5, type: 3}
+    - {fileID: 8300000, guid: cc98d3fa19c619347addb8d110ffa8ed, type: 3}
+    - {fileID: 8300000, guid: 184351eef7e32734eb9c644fcbbd61f1, type: 3}
+    - {fileID: 8300000, guid: e3f2fcdb3c5f6b04488056703603ae0f, type: 3}
+    volume: 0.7
+    pitch: {x: 0.92, y: 1.08}
+  - key: step.stone.run
+    clips:
+    - {fileID: 8300000, guid: f0a531adc47d16241b214d2aef7f86a5, type: 3}
+    - {fileID: 8300000, guid: cff194eec4e6c4f41b4a856faf88ff44, type: 3}
+    - {fileID: 8300000, guid: 529c0966be14ac6439158fe55f756a47, type: 3}
+    - {fileID: 8300000, guid: 5c499d6783a25f34b8675e31f5fc02c1, type: 3}
+    - {fileID: 8300000, guid: e36c3160c9849cc4cbb9c3da59582c90, type: 3}
+    volume: 0.75
+    pitch: {x: 0.95, y: 1.08}
+  - key: step.stone.jump
+    clips:
+    - {fileID: 8300000, guid: 800ba14c67d55d34ea705f9ab75831bb, type: 3}
+    volume: 0.6
+    pitch: {x: 0.95, y: 1.05}
+  - key: step.stone.land
+    clips:
+    - {fileID: 8300000, guid: 9e6abf15cd21d174ab37fe578bdcbfe5, type: 3}
+    volume: 0.8
+    pitch: {x: 0.92, y: 1.05}
+  - key: step.stone.walk.chain
+    clips:
+    - {fileID: 8300000, guid: ac85a762aab9f3c41a0311bfb02e0bf4, type: 3}
+    - {fileID: 8300000, guid: fc9ab877515bb3d4a84c10f803d7a3c6, type: 3}
+    - {fileID: 8300000, guid: 38e6de787c2894147bf5c268a03badb6, type: 3}
+    - {fileID: 8300000, guid: d69d4448478410d4fb40cd415f2d445b, type: 3}
+    - {fileID: 8300000, guid: a6bdebc3392889f4499607c97aea7363, type: 3}
+    volume: 0.7
+    pitch: {x: 0.92, y: 1.08}
+  - key: step.stone.run.chain
+    clips:
+    - {fileID: 8300000, guid: fcfc62ad7d390e04886f05237cda9200, type: 3}
+    - {fileID: 8300000, guid: e054f7bf9e70b4e4bb745e418363c010, type: 3}
+    - {fileID: 8300000, guid: bd90faa01f266104297055b2eabaac33, type: 3}
+    - {fileID: 8300000, guid: 29594dd7dab770a4ea79fad37fad7993, type: 3}
+    - {fileID: 8300000, guid: e2afc180fc6cca34e91d71de96a395ef, type: 3}
+    volume: 0.75
+    pitch: {x: 0.95, y: 1.08}
+  - key: step.stone.land.chain
+    clips:
+    - {fileID: 8300000, guid: 8eb57ebeaa4c1ce49a45ad9da61a767b, type: 3}
+    volume: 0.85
+    pitch: {x: 0.92, y: 1.05}
+  - key: step.wood.walk
+    clips:
+    - {fileID: 8300000, guid: 1b96918f136b20c4eba23e61fc0a1a69, type: 3}
+    - {fileID: 8300000, guid: 7f57f0290bb43a049a6e029df505fb7b, type: 3}
+    - {fileID: 8300000, guid: cbee30c459e3bf14690909306b1c539b, type: 3}
+    - {fileID: 8300000, guid: ad67905c2988cb7429dd96265fab00d6, type: 3}
+    - {fileID: 8300000, guid: ed100ea075695cc459fd115360df6da9, type: 3}
+    volume: 0.7
+    pitch: {x: 0.92, y: 1.08}
+  - key: step.wood.run
+    clips:
+    - {fileID: 8300000, guid: 9b3b38dbd73706a4e85c812912a55b1c, type: 3}
+    - {fileID: 8300000, guid: aa0b8d9accd924a4d9fed33236c943e3, type: 3}
+    - {fileID: 8300000, guid: ba8eee16b01848e4bbf27172a6067c50, type: 3}
+    - {fileID: 8300000, guid: 56d9edca452c9aa43981e429b662dd97, type: 3}
+    - {fileID: 8300000, guid: 6d97577a908a7fc4ca970ff47ad44f92, type: 3}
+    volume: 0.75
+    pitch: {x: 0.95, y: 1.08}
+  - key: step.wood.jump
+    clips:
+    - {fileID: 8300000, guid: 4e04bc8b54ebb5444985c1aa972fcbec, type: 3}
+    volume: 0.6
+    pitch: {x: 0.95, y: 1.05}
+  - key: step.wood.land
+    clips:
+    - {fileID: 8300000, guid: 32ca6285f1d7ce2449aeac3c2307ee63, type: 3}
+    volume: 0.8
+    pitch: {x: 0.92, y: 1.05}
+  - key: step.wood.walk.chain
+    clips:
+    - {fileID: 8300000, guid: 91311f0ab444ca545980a6ad061e38ab, type: 3}
+    - {fileID: 8300000, guid: 9c14206b502d2e641b62744f4f17d91d, type: 3}
+    - {fileID: 8300000, guid: fb5ec7754d4d1314cb92041b334e15fe, type: 3}
+    - {fileID: 8300000, guid: 1c646e3ff7110c04fae3bcf3241cce9b, type: 3}
+    - {fileID: 8300000, guid: dc816637c782d004fad609cb55f5f069, type: 3}
+    volume: 0.7
+    pitch: {x: 0.92, y: 1.08}
+  - key: step.wood.run.chain
+    clips:
+    - {fileID: 8300000, guid: 6bed882f777f83647b7950fdcaf9af5b, type: 3}
+    - {fileID: 8300000, guid: 9900c6fd583786d42b93ae1b046dfb05, type: 3}
+    - {fileID: 8300000, guid: aa00cfd1329f04f43a552202c9c6d14b, type: 3}
+    - {fileID: 8300000, guid: 856310d8d3db27f47bf64eaa4ecc2c45, type: 3}
+    - {fileID: 8300000, guid: 02ecc34a1076a4e44983cc7a0ceca240, type: 3}
+    volume: 0.75
+    pitch: {x: 0.95, y: 1.08}
+  - key: step.wood.land.chain
+    clips:
+    - {fileID: 8300000, guid: 3e988cc3dd29168489b90d9fdb90e04c, type: 3}
+    volume: 0.85
+    pitch: {x: 0.92, y: 1.05}
+  - key: step.water.walk
+    clips:
+    - {fileID: 8300000, guid: 6b0c119f106a224408f42f8d4bf7003d, type: 3}
+    - {fileID: 8300000, guid: 6870cc6f726a5fc4f80cfd2a3baa8a87, type: 3}
+    - {fileID: 8300000, guid: 37b420108e4a07c44a343cd7c47c7773, type: 3}
+    - {fileID: 8300000, guid: a7e5fbc5ba673ab48aa7e7387e55733d, type: 3}
+    - {fileID: 8300000, guid: 9fbbf0960c4335a49a2289103f3666ff, type: 3}
+    volume: 0.7
+    pitch: {x: 0.92, y: 1.08}
+  - key: step.water.run
+    clips:
+    - {fileID: 8300000, guid: dfd6f9308c8bec44492da84b92cf6943, type: 3}
+    - {fileID: 8300000, guid: 84874f9f89e6642458afb99b9e653b9a, type: 3}
+    - {fileID: 8300000, guid: fc0f7f279773aa24198fcdcdf1ba8b06, type: 3}
+    - {fileID: 8300000, guid: fb63b02a0ac6df74996acec53cc19e3a, type: 3}
+    - {fileID: 8300000, guid: cd77dd65ec156f146a05a207572c55fa, type: 3}
+    volume: 0.75
+    pitch: {x: 0.95, y: 1.08}
+  - key: step.water.jump
+    clips:
+    - {fileID: 8300000, guid: 35c88957f0bb16b43b8642f81fdc3283, type: 3}
+    volume: 0.6
+    pitch: {x: 0.95, y: 1.05}
+  - key: step.water.land
+    clips:
+    - {fileID: 8300000, guid: 9a77c7d05361bae45a5c56805c76bdec, type: 3}
+    volume: 0.8
+    pitch: {x: 0.92, y: 1.05}
+  - key: step.water.walk.chain
+    clips:
+    - {fileID: 8300000, guid: 868724d3c40b9c448a38dd385dc0e697, type: 3}
+    - {fileID: 8300000, guid: 843e78ce323077f4fa886811431b9e91, type: 3}
+    - {fileID: 8300000, guid: a377fe71fcacbd241b6201aa5a48a8c4, type: 3}
+    - {fileID: 8300000, guid: 4251bc20e883a90419b08a467308231d, type: 3}
+    - {fileID: 8300000, guid: c83b590092b6ea74c966081bb71c86c7, type: 3}
+    volume: 0.7
+    pitch: {x: 0.92, y: 1.08}
+  - key: step.water.run.chain
+    clips:
+    - {fileID: 8300000, guid: 0b537897c61a6c540a5800b09e6e2fe3, type: 3}
+    - {fileID: 8300000, guid: 744c61ea3c16fe742b2a65686a06e359, type: 3}
+    - {fileID: 8300000, guid: 22b4b8795edad524292b212dc8cd279a, type: 3}
+    - {fileID: 8300000, guid: 7833764baf5e4944cab08256027538ad, type: 3}
+    - {fileID: 8300000, guid: ac2f4198cf8bf1748977563c4f4cdc9f, type: 3}
+    volume: 0.75
+    pitch: {x: 0.95, y: 1.08}
+  - key: step.water.land.chain
+    clips:
+    - {fileID: 8300000, guid: 5cfda24de73a94c41bef588e790e277a, type: 3}
+    volume: 0.85
+    pitch: {x: 0.92, y: 1.05}
+  - key: step.grass.walk
+    clips:
+    - {fileID: 8300000, guid: 18f1ff003e8fbdb44aba8266f6e1d168, type: 3}
+    - {fileID: 8300000, guid: 59cd085e234f32e4daddd2e589174a96, type: 3}
+    - {fileID: 8300000, guid: 2f96d3d47551ed848be9307342dcd667, type: 3}
+    - {fileID: 8300000, guid: 4901040e735fd2547870b06a27124c49, type: 3}
+    - {fileID: 8300000, guid: 4dcd8f2dc477f5e4aa277ee503048ee8, type: 3}
+    - {fileID: 8300000, guid: 15b220b1b01e9d8469f3b754b8eb2a10, type: 3}
+    - {fileID: 8300000, guid: 79a7606463e6a0748b531715f315489d, type: 3}
+    - {fileID: 8300000, guid: aa859614ff9b2234e8547d93e1cd9e73, type: 3}
+    - {fileID: 8300000, guid: 7a1ca87fc8b38af43bd269e557438cf3, type: 3}
+    - {fileID: 8300000, guid: e85ebefcaa228bc42adb2554e5a428d4, type: 3}
+    - {fileID: 8300000, guid: 363fb6bde7237674c9ab1b4ea4db05a3, type: 3}
+    - {fileID: 8300000, guid: bd2e21727b290c94586e70231e309cbd, type: 3}
+    - {fileID: 8300000, guid: 7e30146df5f9bb84d9d63ed8211311b9, type: 3}
+    - {fileID: 8300000, guid: dc51086bc85dc5448b059b6487ce0e0b, type: 3}
+    - {fileID: 8300000, guid: bf247942e61355f4d9d1804c09c647ee, type: 3}
+    - {fileID: 8300000, guid: 50d72a013f13ce0488147b799a838890, type: 3}
+    - {fileID: 8300000, guid: a829296e83128554cba9da342d83d361, type: 3}
+    - {fileID: 8300000, guid: 5a7bf85c9d703074db7e82ff2ce16e6a, type: 3}
+    - {fileID: 8300000, guid: 5d8455fb534849442ad490965ff71279, type: 3}
+    - {fileID: 8300000, guid: f4eb0a209807fbb40bd0759085f6f882, type: 3}
+    - {fileID: 8300000, guid: c88f941f0652e8048be78e94b6879648, type: 3}
+    - {fileID: 8300000, guid: 3a9cd2eed86bb634c9da9b5864798f87, type: 3}
+    - {fileID: 8300000, guid: 80239785e252f734a942b4bd5c1b91e1, type: 3}
+    - {fileID: 8300000, guid: d1b0c91370b0bcb4fa83f9d084f31dba, type: 3}
+    - {fileID: 8300000, guid: 07902d35c76dec04495ae89be0bca886, type: 3}
+    - {fileID: 8300000, guid: b224ea4077fd9804c825863a283d50a6, type: 3}
+    - {fileID: 8300000, guid: dc739d782ed6fe5439fb6de4a13f53bd, type: 3}
+    - {fileID: 8300000, guid: 6cb3eace11794c84db4995aa0a617ad1, type: 3}
+    - {fileID: 8300000, guid: 4437bc80104f4f84a9149c54a918b984, type: 3}
+    - {fileID: 8300000, guid: 592e7903575792e48aed4b7e5b699e71, type: 3}
+    volume: 0.8
+    pitch: {x: 0.9, y: 1.1}
+  - key: step.grass.run
+    clips:
+    - {fileID: 8300000, guid: 18f1ff003e8fbdb44aba8266f6e1d168, type: 3}
+    - {fileID: 8300000, guid: 59cd085e234f32e4daddd2e589174a96, type: 3}
+    - {fileID: 8300000, guid: 2f96d3d47551ed848be9307342dcd667, type: 3}
+    - {fileID: 8300000, guid: 4901040e735fd2547870b06a27124c49, type: 3}
+    - {fileID: 8300000, guid: 4dcd8f2dc477f5e4aa277ee503048ee8, type: 3}
+    - {fileID: 8300000, guid: 15b220b1b01e9d8469f3b754b8eb2a10, type: 3}
+    - {fileID: 8300000, guid: 79a7606463e6a0748b531715f315489d, type: 3}
+    - {fileID: 8300000, guid: aa859614ff9b2234e8547d93e1cd9e73, type: 3}
+    - {fileID: 8300000, guid: 7a1ca87fc8b38af43bd269e557438cf3, type: 3}
+    - {fileID: 8300000, guid: e85ebefcaa228bc42adb2554e5a428d4, type: 3}
+    - {fileID: 8300000, guid: 363fb6bde7237674c9ab1b4ea4db05a3, type: 3}
+    - {fileID: 8300000, guid: bd2e21727b290c94586e70231e309cbd, type: 3}
+    - {fileID: 8300000, guid: 7e30146df5f9bb84d9d63ed8211311b9, type: 3}
+    - {fileID: 8300000, guid: dc51086bc85dc5448b059b6487ce0e0b, type: 3}
+    - {fileID: 8300000, guid: bf247942e61355f4d9d1804c09c647ee, type: 3}
+    - {fileID: 8300000, guid: 50d72a013f13ce0488147b799a838890, type: 3}
+    - {fileID: 8300000, guid: a829296e83128554cba9da342d83d361, type: 3}
+    - {fileID: 8300000, guid: 5a7bf85c9d703074db7e82ff2ce16e6a, type: 3}
+    - {fileID: 8300000, guid: 5d8455fb534849442ad490965ff71279, type: 3}
+    - {fileID: 8300000, guid: f4eb0a209807fbb40bd0759085f6f882, type: 3}
+    - {fileID: 8300000, guid: c88f941f0652e8048be78e94b6879648, type: 3}
+    - {fileID: 8300000, guid: 3a9cd2eed86bb634c9da9b5864798f87, type: 3}
+    - {fileID: 8300000, guid: 80239785e252f734a942b4bd5c1b91e1, type: 3}
+    - {fileID: 8300000, guid: d1b0c91370b0bcb4fa83f9d084f31dba, type: 3}
+    - {fileID: 8300000, guid: 07902d35c76dec04495ae89be0bca886, type: 3}
+    - {fileID: 8300000, guid: b224ea4077fd9804c825863a283d50a6, type: 3}
+    - {fileID: 8300000, guid: dc739d782ed6fe5439fb6de4a13f53bd, type: 3}
+    - {fileID: 8300000, guid: 6cb3eace11794c84db4995aa0a617ad1, type: 3}
+    - {fileID: 8300000, guid: 4437bc80104f4f84a9149c54a918b984, type: 3}
+    - {fileID: 8300000, guid: 592e7903575792e48aed4b7e5b699e71, type: 3}
+    volume: 0.9
+    pitch: {x: 1, y: 1.15}
+  - key: step.grass.jump
+    clips:
+    - {fileID: 8300000, guid: 413b359136615f54296e1f33c0dfa619, type: 3}
+    volume: 0.5
+    pitch: {x: 0.95, y: 1.05}
+  - key: step.grass.land
+    clips:
+    - {fileID: 8300000, guid: 65ad654d374480c448b4a2b930d3d276, type: 3}
+    volume: 0.7
+    pitch: {x: 0.92, y: 1.05}
+  - key: step.grass.walk.chain
+    clips:
+    - {fileID: 8300000, guid: d3b8d3528f6c16748a924feed1126f5f, type: 3}
+    - {fileID: 8300000, guid: 97d35b64317e9e340a53bd683a2cba0f, type: 3}
+    - {fileID: 8300000, guid: 28a1b4fbe5e16fc49a5481ceb4ac174c, type: 3}
+    - {fileID: 8300000, guid: 8f3f2b0e9aa66d7469a4109cdfb43c9a, type: 3}
+    - {fileID: 8300000, guid: ab12aa09d1169844f8621f8794ee136c, type: 3}
+    volume: 0.65
+    pitch: {x: 0.92, y: 1.08}
+  - key: step.grass.run.chain
+    clips:
+    - {fileID: 8300000, guid: 31021f27cfb7046469b4f757ea2b5607, type: 3}
+    - {fileID: 8300000, guid: 2526ed661e53b5c4a8299192f93863a1, type: 3}
+    - {fileID: 8300000, guid: 6a938f89a7645594fb11e7f555e59322, type: 3}
+    - {fileID: 8300000, guid: 2e8b440562bcfba4eaff8f9c6960cabf, type: 3}
+    - {fileID: 8300000, guid: 1be5cd1d2b95f96438cfd2867ab1cb02, type: 3}
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.08}
+  - key: step.grass.land.chain
+    clips:
+    - {fileID: 8300000, guid: d0eb0d4d063db844d857fc3e25493fb4, type: 3}
+    volume: 0.8
+    pitch: {x: 0.92, y: 1.05}
+  - key: dagger.swing
+    clips:
+    - {fileID: 8300000, guid: 3620d45dcb2d37943ae1af9c0ceb0d1d, type: 3}
+    - {fileID: 8300000, guid: 00319db4c0c1bff45899ea6cb4483249, type: 3}
+    - {fileID: 8300000, guid: 4fed9d63e7b1cba43951491ab6913006, type: 3}
+    volume: 0.5
+    pitch: {x: 1.25, y: 1.45}
+  - key: dagger.hit
+    clips:
+    - {fileID: 8300000, guid: de31e04228cb73740898710b75a004d3, type: 3}
+    - {fileID: 8300000, guid: aaa8a2854f4c1d34aa5f5ba765ea8f7e, type: 3}
+    - {fileID: 8300000, guid: 03aeebf7d572aa9429aa33dba44909a2, type: 3}
+    volume: 0.8
+    pitch: {x: 1.05, y: 1.2}
+  - key: dagger.draw
+    clips:
+    - {fileID: 8300000, guid: 85717aa67f1924f43b54b9dceba8f450, type: 3}
+    - {fileID: 8300000, guid: 1f6380891a8306644893eb49c21a38e2, type: 3}
+    volume: 0.5
+    pitch: {x: 1.25, y: 1.4}
+  - key: dagger.sheath
+    clips:
+    - {fileID: 8300000, guid: 8084e2dda7338264c9fc573cd28694f7, type: 3}
+    - {fileID: 8300000, guid: 9ac8b79bb225efe4c84758dd7ad42563, type: 3}
+    volume: 0.5
+    pitch: {x: 1.25, y: 1.4}
+  - key: player.hurt
+    clips:
+    - {fileID: 8300000, guid: de31e04228cb73740898710b75a004d3, type: 3}
+    - {fileID: 8300000, guid: aaa8a2854f4c1d34aa5f5ba765ea8f7e, type: 3}
+    - {fileID: 8300000, guid: 03aeebf7d572aa9429aa33dba44909a2, type: 3}
+    volume: 0.9
+    pitch: {x: 0.78, y: 0.9}
+  - key: player.blocked
+    clips:
+    - {fileID: 8300000, guid: 34bcd03eba5bbc949bdd7668b7a8bf15, type: 3}
+    - {fileID: 8300000, guid: 3d85f2d2f751ee149a294e6948c7b1bc, type: 3}
+    - {fileID: 8300000, guid: f91fa4447042e054189d3fe4288346ec, type: 3}
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+  - key: player.parry
+    clips:
+    - {fileID: 8300000, guid: f743f2de95c533a429ae365fedf35e1c, type: 3}
+    - {fileID: 8300000, guid: 6ec5cd462bfdaff49868cc77df75e66e, type: 3}
+    - {fileID: 8300000, guid: 69669a178c574d54e97f550d5ec2c109, type: 3}
+    volume: 1
+    pitch: {x: 0.95, y: 1.05}
+  - key: player.death
+    clips:
+    - {fileID: 8300000, guid: c2f1252ee01e3354ab64b42822c09f2a, type: 3}
+    volume: 0.9
+    pitch: {x: 0.65, y: 0.7}
+  - key: player.heartbeat
+    clips:
+    - {fileID: 8300000, guid: 3f3f53e78d37ec748ab22d398bba2a23, type: 3}
+    volume: 0.8
+    pitch: {x: 1, y: 1}
+  - key: player.ember
+    clips:
+    - {fileID: 8300000, guid: 646337613fd778c47b40bdb7afd6f440, type: 3}
+    - {fileID: 8300000, guid: b249dc27f94f03c488c601684df45c8a, type: 3}
+    volume: 0.22
+    pitch: {x: 1.3, y: 1.5}
+  - key: card.fail
+    clips:
+    - {fileID: 8300000, guid: 166ba2ef7cc73c14496c458fd45ce94b, type: 3}
+    - {fileID: 8300000, guid: ccf72cbc9af4f714a976c54895c4b1f9, type: 3}
+    - {fileID: 8300000, guid: 340ce9d5616a7aa4a9c34c3aaf58388b, type: 3}
+    - {fileID: 8300000, guid: e0957ae01c58fd440893e228a01c7996, type: 3}
+    volume: 0.35
+    pitch: {x: 0.6, y: 0.7}
+  - key: enemy.swing
+    clips:
+    - {fileID: 8300000, guid: 3620d45dcb2d37943ae1af9c0ceb0d1d, type: 3}
+    - {fileID: 8300000, guid: 00319db4c0c1bff45899ea6cb4483249, type: 3}
+    - {fileID: 8300000, guid: 4fed9d63e7b1cba43951491ab6913006, type: 3}
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+  - key: enemy.alert.soldier
+    clips:
+    - {fileID: 8300000, guid: 85717aa67f1924f43b54b9dceba8f450, type: 3}
+    - {fileID: 8300000, guid: 1f6380891a8306644893eb49c21a38e2, type: 3}
+    volume: 0.8
+    pitch: {x: 0.85, y: 0.95}
+  - key: enemy.alert.skeleton
+    clips:
+    - {fileID: 8300000, guid: 10021a974973aa545adb5f20523e278d, type: 3}
+    volume: 0.7
+    pitch: {x: 1.3, y: 1.5}
+  - key: enemy.hurt.armor
+    clips:
+    - {fileID: 8300000, guid: 34bcd03eba5bbc949bdd7668b7a8bf15, type: 3}
+    - {fileID: 8300000, guid: 3d85f2d2f751ee149a294e6948c7b1bc, type: 3}
+    - {fileID: 8300000, guid: f91fa4447042e054189d3fe4288346ec, type: 3}
+    volume: 0.5
+    pitch: {x: 0.95, y: 1.05}
+  - key: enemy.hurt.bone
+    clips:
+    - {fileID: 8300000, guid: 0cfbb515d16683a4d97c517cd60ad98d, type: 3}
+    - {fileID: 8300000, guid: a36e1132686e0e34fab84f02cf0d0319, type: 3}
+    - {fileID: 8300000, guid: 9b9e9d87226033b4388a59a9e6c2565a, type: 3}
+    - {fileID: 8300000, guid: 598cbc89c50aa284aaf848b35dee33dd, type: 3}
+    - {fileID: 8300000, guid: 039d53026e0814547bf9d81abd26ac87, type: 3}
+    volume: 0.6
+    pitch: {x: 1, y: 1.15}
+  - key: enemy.death.body
+    clips:
+    - {fileID: 8300000, guid: d0eb0d4d063db844d857fc3e25493fb4, type: 3}
+    volume: 1
+    pitch: {x: 0.95, y: 1.05}
+  - key: enemy.death.bones
+    clips:
+    - {fileID: 8300000, guid: 0cfbb515d16683a4d97c517cd60ad98d, type: 3}
+    - {fileID: 8300000, guid: a36e1132686e0e34fab84f02cf0d0319, type: 3}
+    - {fileID: 8300000, guid: 9b9e9d87226033b4388a59a9e6c2565a, type: 3}
+    - {fileID: 8300000, guid: 598cbc89c50aa284aaf848b35dee33dd, type: 3}
+    - {fileID: 8300000, guid: 039d53026e0814547bf9d81abd26ac87, type: 3}
+    volume: 0.9
+    pitch: {x: 0.9, y: 1.1}
+  - key: enemy.weapondrop
+    clips:
+    - {fileID: 8300000, guid: 34bcd03eba5bbc949bdd7668b7a8bf15, type: 3}
+    - {fileID: 8300000, guid: 3d85f2d2f751ee149a294e6948c7b1bc, type: 3}
+    - {fileID: 8300000, guid: f91fa4447042e054189d3fe4288346ec, type: 3}
+    volume: 0.6
+    pitch: {x: 0.75, y: 0.85}
+  - key: door.open
+    clips:
+    - {fileID: 8300000, guid: 614e1488f4bd49c4cae22ea0d580d359, type: 3}
+    - {fileID: 8300000, guid: e527520a37d941c40ac839117ac39b64, type: 3}
+    volume: 0.8
+    pitch: {x: 0.93, y: 1.05}
+  - key: door.close
+    clips:
+    - {fileID: 8300000, guid: ad27de7f041f90b40861628357ba9a17, type: 3}
+    - {fileID: 8300000, guid: 64973da4f5d8890478ad65178623354f, type: 3}
+    volume: 0.8
+    pitch: {x: 0.93, y: 1.05}
+  - key: chest.unlock
+    clips:
+    - {fileID: 8300000, guid: 4e8837757a69b9148ba0cbcd0fe04890, type: 3}
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+  - key: chest.open
+    clips:
+    - {fileID: 8300000, guid: 41c00b62ecf9be844902df7b260208c6, type: 3}
+    - {fileID: 8300000, guid: 849f932f8a5740049bb78e391adced29, type: 3}
+    volume: 0.85
+    pitch: {x: 0.95, y: 1.05}
+  - key: card.Slash
+    clips:
+    - {fileID: 8300000, guid: da7597b30806ca741b37c9e4f8ca9de0, type: 3}
+    - {fileID: 8300000, guid: d99c58219c0c03d45b3dc32498169a01, type: 3}
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+  - key: card.SmolderingBlade
+    clips:
+    - {fileID: 8300000, guid: 69928f5833ef3f441a6349d0a5edd76a, type: 3}
+    - {fileID: 8300000, guid: 139132ecc628ffd409edaed0426749dd, type: 3}
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+  - key: card.Lunge
+    clips:
+    - {fileID: 8300000, guid: bdff0baf249b9e44f8813c1c41087457, type: 3}
+    - {fileID: 8300000, guid: 0235291f882813e4d8267308e0251afb, type: 3}
+    - {fileID: 8300000, guid: e59772d78ffab0e4491d24bd4b06af63, type: 3}
+    volume: 0.7
+    pitch: {x: 1.1, y: 1.2}
+  - key: card.AshWave
+    clips:
+    - {fileID: 8300000, guid: 0737c89470075e14d95a5df2158e9fa9, type: 3}
+    - {fileID: 8300000, guid: 98ee798ba65c43f4cbaffe377986c549, type: 3}
+    volume: 0.8
+    pitch: {x: 0.75, y: 0.85}
+  - key: card.Execution
+    clips:
+    - {fileID: 8300000, guid: 69928f5833ef3f441a6349d0a5edd76a, type: 3}
+    - {fileID: 8300000, guid: 139132ecc628ffd409edaed0426749dd, type: 3}
+    volume: 0.8
+    pitch: {x: 0.72, y: 0.8}
+  - key: card.Flurry
+    clips:
+    - {fileID: 8300000, guid: 69928f5833ef3f441a6349d0a5edd76a, type: 3}
+    - {fileID: 8300000, guid: 139132ecc628ffd409edaed0426749dd, type: 3}
+    volume: 0.6
+    pitch: {x: 1.2, y: 1.3}
+  - key: card.BrandOfHeresy
+    clips:
+    - {fileID: 8300000, guid: 4bfffeaaffce17948812dfc9515e512f, type: 3}
+    - {fileID: 8300000, guid: ac6ce33c0f04cbc43bb69a67f8031b30, type: 3}
+    - {fileID: 8300000, guid: 25a11030bd849c3488728feeb1719b6d, type: 3}
+    volume: 0.8
+    pitch: {x: 0.7, y: 0.8}
+  - key: card.HollowEcho
+    clips:
+    - {fileID: 8300000, guid: fe433435247492842af5ff908c6afe32, type: 3}
+    - {fileID: 8300000, guid: fdaf23e21336209479b3d4f1342dc6b9, type: 3}
+    volume: 0.7
+    pitch: {x: 0.65, y: 0.75}
+  - key: card.SacrificialAsh
+    clips:
+    - {fileID: 8300000, guid: bdff0baf249b9e44f8813c1c41087457, type: 3}
+    - {fileID: 8300000, guid: 0235291f882813e4d8267308e0251afb, type: 3}
+    - {fileID: 8300000, guid: e59772d78ffab0e4491d24bd4b06af63, type: 3}
+    volume: 0.7
+    pitch: {x: 0.68, y: 0.75}
+  - key: card.ShieldOfFaith
+    clips:
+    - {fileID: 8300000, guid: 59d3a943f233a004384e0902036582c8, type: 3}
+    - {fileID: 8300000, guid: b4bc3c26612b8184eb523c903450e797, type: 3}
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+  - key: card.Parry
+    clips:
+    - {fileID: 8300000, guid: 558ba97ee377c80488ccae9ebe023b56, type: 3}
+    - {fileID: 8300000, guid: 5417e78d8b0ea3a49afbe5c4376df569, type: 3}
+    volume: 0.5
+    pitch: {x: 1.3, y: 1.4}
+  - key: card.Repulsion
+    clips:
+    - {fileID: 8300000, guid: f4e4cf5afd35edb4fadcb20d270b9b00, type: 3}
+    - {fileID: 8300000, guid: 5997370ebf52865479e54ebd4d8442be, type: 3}
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+  - key: card.ShadowStep
+    clips:
+    - {fileID: 8300000, guid: 492fda3c16773c148917a7702e60ba9a, type: 3}
+    - {fileID: 8300000, guid: e21b13b042ec4bd4ab8bbc51aef00c9c, type: 3}
+    volume: 0.7
+    pitch: {x: 0.8, y: 0.9}
+  - key: card.Penance
+    clips:
+    - {fileID: 8300000, guid: 11f24be2fd4975745a68e759526539d6, type: 3}
+    - {fileID: 8300000, guid: 2f38e4e5ef88d7b409c565e2d63001ed, type: 3}
+    volume: 0.5
+    pitch: {x: 0.78, y: 0.85}
+  - key: card.type.attack
+    clips:
+    - {fileID: 8300000, guid: bdff0baf249b9e44f8813c1c41087457, type: 3}
+    - {fileID: 8300000, guid: 0235291f882813e4d8267308e0251afb, type: 3}
+    - {fileID: 8300000, guid: e59772d78ffab0e4491d24bd4b06af63, type: 3}
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+  - key: card.type.defense
+    clips:
+    - {fileID: 8300000, guid: 59d3a943f233a004384e0902036582c8, type: 3}
+    - {fileID: 8300000, guid: b4bc3c26612b8184eb523c903450e797, type: 3}
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+  - key: card.type.junk
+    clips:
+    - {fileID: 8300000, guid: 4bfffeaaffce17948812dfc9515e512f, type: 3}
+    - {fileID: 8300000, guid: ac6ce33c0f04cbc43bb69a67f8031b30, type: 3}
+    - {fileID: 8300000, guid: 25a11030bd849c3488728feeb1719b6d, type: 3}
+    volume: 0.4
+    pitch: {x: 1.25, y: 1.35}
+  - key: card.type.curse
+    clips:
+    - {fileID: 8300000, guid: 4bfffeaaffce17948812dfc9515e512f, type: 3}
+    - {fileID: 8300000, guid: ac6ce33c0f04cbc43bb69a67f8031b30, type: 3}
+    - {fileID: 8300000, guid: 25a11030bd849c3488728feeb1719b6d, type: 3}
+    volume: 0.7
+    pitch: {x: 0.55, y: 0.65}
+  - key: amb.forest.day
+    clips:
+    - {fileID: 8300000, guid: 124c3f663d75d454f88f19836550cadc, type: 3}
+    volume: 0.6
+    pitch: {x: 1, y: 1}
+  - key: amb.forest.day.rain
+    clips:
+    - {fileID: 8300000, guid: 15dbbf86e1de84a4ebb8471edf7558f0, type: 3}
+    volume: 0.6
+    pitch: {x: 1, y: 1}
+  - key: amb.forest.day.storm
+    clips:
+    - {fileID: 8300000, guid: e1e179198fd12cf4db4d85366c8d0338, type: 3}
+    volume: 0.65
+    pitch: {x: 1, y: 1}
+  - key: amb.interior.day
+    clips:
+    - {fileID: 8300000, guid: 7d69a3fb45faa114ca169977282459e6, type: 3}
+    volume: 0.55
+    pitch: {x: 1, y: 1}
+  - key: amb.interior.day.rain
+    clips:
+    - {fileID: 8300000, guid: bfba9dceb6595924a8a64fee8baa66d0, type: 3}
+    volume: 0.55
+    pitch: {x: 1, y: 1}
+  - key: amb.interior.day.storm
+    clips:
+    - {fileID: 8300000, guid: e7ab9c28da3ecc8418a4759fc95d27ab, type: 3}
+    volume: 0.6
+    pitch: {x: 1, y: 1}

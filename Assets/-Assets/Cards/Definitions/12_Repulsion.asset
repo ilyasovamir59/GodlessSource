@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13df1d03a280387498d4c106524edf2b, type: 3}
+  m_Name: 12_Repulsion
+  m_EditorClassIdentifier: 
+  id: Repulsion
+  displayName: Repulse
+  type: 1
+  keywords: 0
+  art: {fileID: 2800000, guid: fe17e4ed136b5594d80ae188bfd3687c, type: 3}
+  titledArt: 1
+  crossMark: {fileID: 2800000, guid: ca366d1e2805f7d47aed92f814903a73, type: 3}
+  cost: 1
+  upgradedCost: -1
+  description: 'Pushes away everyone within {radius} m: {damage} damage and a short
+    stun.'
+  upgradedDescription: 
+  values:
+  - key: damage
+    kind: 1
+    baseValue: 3
+    upgradedValue: 6
+  - key: radius
+    kind: 0
+    baseValue: 4
+    upgradedValue: 5
+  effects:
+  - rid: 4010089419234607324
+  canUpgrade: 1
+  castStyle: 0
+  releaseDelay: 0.28
+  references:
+    version: 2
+    RefIds:
+    - rid: 4010089419234607324
+      type: {class: DamageAreaEffect, ns: , asm: Assembly-CSharp}
+      data:
+        condition: 0
+        damageKey: damage
+        radiusKey: radius
+        radius: 4
+        knockback: 7
+        stun: 0.6

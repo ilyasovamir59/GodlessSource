@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d8c603f767d3f54692f671cabde9ed1, type: 3}
+  m_Name: hood
+  m_EditorClassIdentifier: 
+  id: hood
+  displayName: Hood
+  description: 'A worn traveller hood of coarse wool. Pulled low, it hides your face
+    in shadow: people will not run from you at first sight.'
+  category: 6
+  icon: {fileID: 2800000, guid: 371de28ce3e75af4dbb0a27c1ab7cb1e, type: 3}
+  color: {r: 0.32, g: 0.27, b: 0.22, a: 1}
+  sellPrice: 3
+  maxStack: 1
+  healAmount: 0
+  staminaAmount: 0
+  weaponPrefab: {fileID: 0}
+  heldPrefab: {fileID: 0}
+  hidesFace: 1

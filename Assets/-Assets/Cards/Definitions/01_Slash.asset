@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13df1d03a280387498d4c106524edf2b, type: 3}
+  m_Name: 01_Slash
+  m_EditorClassIdentifier: 
+  id: Slash
+  displayName: Cleave
+  type: 0
+  keywords: 0
+  art: {fileID: 2800000, guid: 9ea7c7a8a9bcd6d4f86a4bc945ba3cfd, type: 3}
+  cost: 1
+  upgradedCost: -1
+  description: 'Wide swing: {damage} damage to everyone in front of you. Knocks back.'
+  upgradedDescription: 
+  values:
+  - key: damage
+    kind: 1
+    baseValue: 9
+    upgradedValue: 13
+  effects:
+  - rid: 4010089419234607322
+  canUpgrade: 1
+  castStyle: 0
+  releaseDelay: 0.28
+  references:
+    version: 2
+    RefIds:
+    - rid: 4010089419234607322
+      type: {class: DamageConeEffect, ns: , asm: Assembly-CSharp}
+      data:
+        condition: 0
+        damageKey: damage
+        rangeKey: 
+        range: 3
+        angle: 110
+        knockback: 3
+        stun: 0

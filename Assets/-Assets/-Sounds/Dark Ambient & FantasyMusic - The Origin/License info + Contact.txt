@@ -1,0 +1,39 @@
+TERMS OF USE, SYNCHRONIZATION, AND MUSIC ATTRIBUTION LICENSE: 
+By downloading, acquiring, or using the audio files included in this package via the itch.io platform, 
+the user (hereinafter, the "Licensee") enters into a binding agreement regarding the following terms and conditions established by the Author:
+ 
+1. SUBJECT MATTER AND GRATUITOUS NATURE OF THE FIXATION (NO UPFRONT FEE): 
+The Author grants a non-exclusive, royalty-free license solely for the synchronization and fixation of their musical works within multimedia projects (video games, animations, or audiovisual productions). 
+The Licensee is exempt from paying any initial fee, access charge, or upfront fee for the right to include the audio in the visual medium.
+
+2. STRICT OBLIGATION OF ATTRIBUTION AND CREDIT. 
+It is a mandatory condition for the validity of this license that the Licensee provide due credit to the Author within the developed project. 
+For Video Games: Credits must appear visibly in the end credits section, the main menu, or the game's license text file. 
+For Audiovisual Productions: They must be included in the rolling end credits or in the description on the distribution platform (YouTube, Twitch, etc.). 
+Required format: "Music by Blatt Siro".
+
+3. STRICT PROHIBITIONS ON COMMERCIALIZATION AND DISTRIBUTION. 
+This license is limited exclusively to authorized synchronization. 
+The Licensee, or any third party, is strictly prohibited from engaging in the following acts: Independent commercial exploitation: Selling, renting, sublicensing, or redistributing the audio files in isolation or separate from the visual media (sale of the soundtrack as a standalone asset is prohibited). 
+Phonographic distribution: Uploading or distributing the musical works on audio streaming platforms (such as Spotify, Apple Music, Deezer, YouTube Music, among others) under their own name or brand. 
+Content ID and Digital Fingerprinting systems: Registering the resulting audiovisual material in automated monetization systems that claim copyright or block the original composition on the internet.
+
+4. COPYRIGHT RESERVATION (SADAIC) 
+The Author retains full economic and intellectual property rights over their entire catalog. 
+Royalties derived from the public performance, broadcasting, and reproduction of the final project shall be collected exclusively through SADAIC (Argentine Society of Authors and Composers of Music). 
+These fees are managed collectively and paid by distribution platforms or mass-exhibition networks, without incurring direct costs or out-of-pocket expenses for the developer. 
+Should the distribution platform, distributor, or television channel require the submission of a music cue sheet, the Licensee is legally obligated to declare the following registration details:
+
+Author / Composer: Cristian Garay 
+Management Society: SADAIC 
+IPI/CAE Code: 752976795 
+Work Identification: Echoes of Midgard
+
+Artist: Blatt Siro
+Composer: Cristian Garay
+Album: Echoes of Midgard
+Genre: Dark Folk - Viking
+Released: Sept 25, 2025
+Contact: blattsirocomposer@gmail.com
+
+Thank you!

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13df1d03a280387498d4c106524edf2b, type: 3}
+  m_Name: 14_Penance
+  m_EditorClassIdentifier: 
+  id: Penance
+  displayName: Penance
+  type: 1
+  keywords: 1
+  art: {fileID: 2800000, guid: f5d987d607047f042ad455662c13f3ec, type: 3}
+  titledArt: 1
+  crossMark: {fileID: 2800000, guid: ca366d1e2805f7d47aed92f814903a73, type: 3}
+  cost: 2
+  upgradedCost: -1
+  description: Restore {heal} health.
+  upgradedDescription: 
+  values:
+  - key: heal
+    kind: 0
+    baseValue: 8
+    upgradedValue: 12
+  effects:
+  - rid: 4010089419234607323
+  canUpgrade: 1
+  castStyle: 0
+  releaseDelay: 0.28
+  references:
+    version: 2
+    RefIds:
+    - rid: 4010089419234607323
+      type: {class: HealEffect, ns: , asm: Assembly-CSharp}
+      data:
+        condition: 0
+        amountKey: heal

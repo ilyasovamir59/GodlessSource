@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d8c603f767d3f54692f671cabde9ed1, type: 3}
+  m_Name: lantern
+  m_EditorClassIdentifier: 
+  id: lantern
+  displayName: Lantern
+  description: An old oil lantern with a warm, shaking flame. Hold it to see in the
+    dark. The night is long here.
+  category: 5
+  icon: {fileID: 2800000, guid: e08afc28712999b49a104befcb16663b, type: 3}
+  color: {r: 1, g: 0.7, b: 0.3, a: 1}
+  sellPrice: 12
+  maxStack: 1
+  healAmount: 0
+  staminaAmount: 0
+  weaponPrefab: {fileID: 0}
+  heldPrefab: {fileID: 6495996302538620192, guid: 9605ebb78f6a5a54d9d0f02490967351, type: 3}

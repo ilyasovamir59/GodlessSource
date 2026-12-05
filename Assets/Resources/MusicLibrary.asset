@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 191758c68dfeb0046b282e15755a5724, type: 3}
+  m_Name: MusicLibrary
+  m_EditorClassIdentifier: 
+  volume: 0.55
+  menu: {fileID: 8300000, guid: fa434d04ebd95444fad03b0964c34fab, type: 3}
+  day:
+  - {fileID: 8300000, guid: 84e29929cf4ed20469c8ee37f84f3d9e, type: 3}
+  - {fileID: 8300000, guid: f09911beaf59d884189b2ddacf55f45e, type: 3}
+  - {fileID: 8300000, guid: 2bfdd2305846df947ad04bf8f97e807a, type: 3}
+  night:
+  - {fileID: 8300000, guid: 998455f31dab189429a75a94a013e756, type: 3}
+  - {fileID: 8300000, guid: 6e2eb10fd399da646ada9dfd7bfd938a, type: 3}
+  tension: {fileID: 8300000, guid: 270d5edc8aca92f4fa291d34be465ad3, type: 3}
+  battle: {fileID: 8300000, guid: 7de99532af749064bb2b5649aaa0275d, type: 3}
+  crickets: {fileID: 8300000, guid: 4229df88376dd9f48bcc721a7434df56, type: 3}
+  cricketsVolume: 0.35

@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13df1d03a280387498d4c106524edf2b, type: 3}
+  m_Name: 05_Execution
+  m_EditorClassIdentifier: 
+  id: Execution
+  displayName: Execution
+  type: 0
+  keywords: 0
+  art: {fileID: 2800000, guid: da6a9b3d019df2c4f8ad3cecae51c5c4, type: 3}
+  titledArt: 1
+  crossMark: {fileID: 2800000, guid: ca366d1e2805f7d47aed92f814903a73, type: 3}
+  cost: 2
+  upgradedCost: 1
+  description: Your next dagger hit within 6s kills a target at or below {threshold}
+    health and refunds 1 Ember. Otherwise +{bonus} damage.
+  upgradedDescription: 
+  values:
+  - key: threshold
+    kind: 3
+    baseValue: 0.3
+    upgradedValue: 0.4
+  - key: bonus
+    kind: 0
+    baseValue: 10
+    upgradedValue: 10
+  effects:
+  - rid: 4010089419234607321
+  canUpgrade: 1
+  castStyle: 0
+  releaseDelay: 0.28
+  references:
+    version: 2
+    RefIds:
+    - rid: 4010089419234607321
+      type: {class: WeaponChargeEffect, ns: , asm: Assembly-CSharp}
+      data:
+        condition: 0
+        charge: 1
+        countKey: 
+        count: 1
+        valueKey: threshold
+        value: 0
+        durationKey: 
+        duration: 6

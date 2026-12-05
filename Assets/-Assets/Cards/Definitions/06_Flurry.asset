@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13df1d03a280387498d4c106524edf2b, type: 3}
+  m_Name: 06_Flurry
+  m_EditorClassIdentifier: 
+  id: Flurry
+  displayName: Flurry
+  type: 0
+  keywords: 0
+  art: {fileID: 2800000, guid: 41630990e5c015743adc0db125bee018, type: 3}
+  titledArt: 1
+  crossMark: {fileID: 2800000, guid: ca366d1e2805f7d47aed92f814903a73, type: 3}
+  cost: 1
+  upgradedCost: -1
+  description: Dagger attack speed +{bonus} for {duration}.
+  upgradedDescription: 
+  values:
+  - key: bonus
+    kind: 3
+    baseValue: 0.4
+    upgradedValue: 0.5
+  - key: duration
+    kind: 4
+    baseValue: 5
+    upgradedValue: 7
+  effects:
+  - rid: 4010089419234607335
+  canUpgrade: 1
+  castStyle: 0
+  releaseDelay: 0.28
+  references:
+    version: 2
+    RefIds:
+    - rid: 4010089419234607335
+      type: {class: StatBuffEffect, ns: , asm: Assembly-CSharp}
+      data:
+        condition: 0
+        stat: 4
+        valueKey: bonus
+        value: 0.4
+        durationKey: duration
+        duration: 5

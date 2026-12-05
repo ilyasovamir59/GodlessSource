@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d8c603f767d3f54692f671cabde9ed1, type: 3}
+  m_Name: wild_apples
+  m_EditorClassIdentifier: 
+  id: wild_apples
+  displayName: Wild Apples
+  description: Small sour apples from a wild tree. Hard as stone, but they still
+    fill the belly.
+  category: 0
+  icon: {fileID: 2800000, guid: 7c680f4ec4439384c8e81449da21b15e, type: 3}
+  color: {r: 0.62, g: 0.2, b: 0.12, a: 1}
+  sellPrice: 2
+  maxStack: 20
+  healAmount: 4
+  staminaAmount: 20
+  weaponPrefab: {fileID: 0}
+  heldPrefab: {fileID: 0}
